@@ -1,577 +1,765 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Ambientes &amp; Inspirações | Noah Arquitetura</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- SEO PRINCIPAL -->
 
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+  <title>Consultoria e Análise de Projetos em Garopaba SC | Noah Arquitetura</title>
 
-body {
-  font-family: 'Montserrat', Arial, sans-serif;
-  background: #f5f5f5;
-  color: #222;
-  line-height: 1.7;
-}
+  <meta name="description" content="Consultoria presencial e análise de projetos arquitetônicos em Garopaba, SC. Avaliação de plantas, funcionalidade, conforto e soluções arquitetônicas antes de construir.">
 
-/* HEADER */
+  <link rel="canonical" href="https://noaharquitetura.com.br/dicas-noah.html">
 
-header {
-  max-width: 1200px;
-  margin: auto;
-  padding: 30px 40px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
-  background: #fff;
-  border-bottom: 1px solid #e5e5e5;
-}
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-.logo-site {
-  font-size: 22px;
-  letter-spacing: 2px;
-  line-height: 1.4;
-}
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-.logo-site a {
-  text-decoration: none;
-  color: #222;
-}
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-}
+  <!-- GOOGLE ANALYTICS -->
 
-nav a {
-  text-decoration: none;
-  color: #2c2c2c;
-  font-size: 14px;
-}
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YCK1E11SHM"></script>
 
-nav a:hover {
-  opacity: .7;
-}
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-YCK1E11SHM');
+  </script>
 
-.ativo {
-  font-weight: 600;
-}
+  <style>
 
-/* TÍTULO E INTRODUÇÃO */
+    :root {
+      --verde: #6b7459;
+      --verde-escuro: #555e44;
+      --texto: #2c2c2c;
+      --bege: #f4f2ee;
+    }
 
-.titulo {
-  max-width: 900px;
-  margin: auto;
-  text-align: center;
-  padding: 55px 20px 30px;
-}
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-.titulo h2 {
-  font-size: 36px;
-  line-height: 1.3;
-  margin-bottom: 16px;
-}
+    body {
+      font-family: Montserrat, Arial, sans-serif;
+      color: var(--texto);
+      background: #fff;
+      line-height: 1.75;
+      font-size: 15px;
+    }
 
-.titulo .subtitulo {
-  color: #596341;
-  font-size: 14px;
-  font-weight: bold;
-  letter-spacing: 1px;
-  margin-bottom: 20px;
-}
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-.titulo p {
-  color: #666;
-}
+    a:focus-visible {
+      outline: 3px solid #b69c76;
+      outline-offset: 4px;
+    }
 
-/* SERVIÇOS */
+    h1, h2, h3 {
+      line-height: 1.25;
+      font-weight: 400;
+    }
 
-.servicos {
-  max-width: 1100px;
-  margin: auto;
-  padding: 10px 20px;
-  display: grid;
-  gap: 24px;
-}
+    h1 {
+      font-size: clamp(33px, 4vw, 54px);
+      font-weight: 300;
+      max-width: 820px;
+    }
 
-.servico {
-  background: #f6f1e8;
-  border: 1px solid #e4ddcf;
-  border-radius: 18px;
-  padding: 32px;
-  text-align: left;
-}
+    h2 {
+      font-size: clamp(26px, 3vw, 36px);
+      font-weight: 300;
+      margin-bottom: 24px;
+    }
 
-.servico h3 {
-  color: #596341;
-  font-size: 24px;
-  line-height: 1.4;
-  margin-bottom: 14px;
-}
+    h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
 
-.servico p {
-  color: #505049;
-  margin-bottom: 16px;
-}
+    p {
+      margin-bottom: 16px;
+    }
 
-.servico p:last-child {
-  margin-bottom: 0;
-}
+    /* TOPO SOCIAL */
 
-.servico .destaque {
-  color: #596341;
-  font-weight: bold;
-}
+    .topo-social {
+      background: #111;
+      color: #fff;
+      padding: 10px 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      font-size: 20px;
+    }
 
-.servico ul {
-  color: #505049;
-  padding-left: 24px;
-  margin-bottom: 18px;
-}
+    .topo-social a:hover {
+      color: #cfa670;
+    }
 
-.servico li {
-  margin-bottom: 8px;
-}
+    /* MENU PRINCIPAL */
 
-/* ESCOLHA DO SERVIÇO */
+    header {
+      max-width: 1200px;
+      margin: auto;
+      padding: 30px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      border-bottom: 1px solid #e5e5e5;
+    }
 
-.escolha {
-  max-width: 1060px;
-  margin: 30px auto;
-  padding: 32px;
-  background: #fff;
-  border-radius: 18px;
-  text-align: left;
-}
+    .marca {
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      white-space: nowrap;
+    }
 
-.escolha h3 {
-  color: #596341;
-  font-size: 24px;
-  line-height: 1.4;
-  margin-bottom: 22px;
-}
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      justify-content: flex-end;
+    }
 
-.escolha p {
-  color: #505049;
-  margin-bottom: 20px;
-}
+    nav a {
+      font-size: 14px;
+      white-space: nowrap;
+    }
 
-.botao-contato {
-  display: inline-block;
-  background: #596341;
-  color: #fff;
-  padding: 14px 24px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: bold;
-}
+    nav a:hover {
+      opacity: .65;
+    }
 
-.botao-contato:hover {
-  background: #424b2f;
-}
+    nav a[aria-current="page"] {
+      color: var(--verde-escuro);
+      font-weight: 600;
+    }
 
-/* GALERIA */
+    /* SEÇÕES */
 
-.galeria {
-  max-width: 1300px;
-  margin: auto;
-  padding: 20px;
-  display: grid;
-  grid-template-columns: repeat(
-    auto-fit,
-    minmax(min(350px, 100%), 1fr)
-  );
-  gap: 25px;
-}
+    .secao {
+      max-width: 1100px;
+      margin: auto;
+      padding: 65px 40px;
+    }
 
-.galeria img {
-  width: 100%;
-  border-radius: 18px;
-  display: block;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, .10);
-  transition: transform .3s;
-}
+    .hero {
+      background: var(--bege);
+    }
 
-.galeria img:hover {
-  transform: translateY(-5px);
-}
+    .hero .secao {
+      padding-top: 90px;
+      padding-bottom: 90px;
+    }
 
-/* FOOTER */
+    .subtitulo {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--verde-escuro);
+      margin-bottom: 18px;
+    }
 
-footer {
-  background: #1e1e1e;
-  color: #fff;
-  text-align: center;
-  padding: 40px 20px 90px;
-  margin-top: 60px;
-}
+    .hero h1 {
+      margin-bottom: 22px;
+    }
 
-.redes {
-  margin-bottom: 15px;
-}
+    .hero p:not(.subtitulo) {
+      max-width: 760px;
+      color: #555;
+    }
 
-.redes a {
-  color: #fff;
-  font-size: 28px;
-  margin: 0 10px;
-}
+    /* BOTÕES */
 
-.redes a:hover {
-  color: #25D366;
-}
+    .btn {
+      display: inline-block;
+      background: var(--verde);
+      color: #fff;
+      padding: 15px 25px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 500;
+      text-align: center;
+    }
 
-.frase-fe {
-  margin-top: 10px;
-  opacity: .7;
-  font-style: italic;
-}
+    .btn:hover {
+      background: var(--verde-escuro);
+    }
 
-/* WHATSAPP */
+    /* ANÁLISE DE PROJETOS */
 
-.whatsapp-float {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  width: 60px;
-  height: 60px;
-  background: #25D366;
-  color: white;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-  font-size: 32px;
-  z-index: 999;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, .3);
-}
+    .grade {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 36px;
+    }
 
-/* CELULAR */
+    .analise {
+      list-style: none;
+    }
 
-@media (max-width: 768px) {
-  header {
-    flex-direction: column;
-    gap: 20px;
-    padding: 25px 20px;
-    text-align: center;
-  }
+    .analise li {
+      padding: 14px 0;
+      border-bottom: 1px solid #e5e5e5;
+    }
 
-  nav {
-    justify-content: center;
-  }
+    .analise i {
+      color: var(--verde);
+      margin-right: 8px;
+    }
 
-  .titulo {
-    padding-top: 40px;
-  }
+    /* ETAPAS DA CONSULTORIA */
 
-  .titulo h2 {
-    font-size: 28px;
-  }
+    .fundo {
+      background: var(--bege);
+    }
 
-  .servico {
-    padding: 24px;
-  }
+    .etapas {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      list-style: none;
+    }
 
-  .servico h3,
-  .escolha h3 {
-    font-size: 22px;
-  }
+    .etapas li {
+      background: #fff;
+      border: 1px solid #e5e1d8;
+      border-radius: 14px;
+      padding: 25px;
+    }
 
-  .escolha {
-    margin: 25px 20px;
-    padding: 24px;
-  }
+    .etapas i {
+      color: var(--verde-escuro);
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
 
-  .galeria {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
+    .etapas p {
+      color: #666;
+      margin: 0;
+    }
+
+    .experiencia {
+      max-width: 850px;
+    }
+
+    .nota {
+      font-size: 13px;
+      color: #666;
+      border-top: 1px solid #e5e5e5;
+      padding-top: 18px;
+    }
+
+    /* CONTATO */
+
+    .contato {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 65px 25px;
+    }
+
+    .contato p {
+      max-width: 700px;
+      margin: 0 auto 24px;
+      color: #ddd;
+    }
+
+    /* RODAPÉ */
+
+    footer {
+      background: #1e1e1e;
+      color: #fff;
+      text-align: center;
+      padding: 30px 20px 40px;
+      border-top: 1px solid #444;
+      font-size: 13px;
+    }
+
+    footer p {
+      margin: 8px 0;
+    }
+
+    .redes {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    .frase-fe {
+      font-style: italic;
+      opacity: .75;
+    }
+
+    /* WHATSAPP FLUTUANTE */
+
+    .whatsapp-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 60px;
+      height: 60px;
+      display: grid;
+      place-items: center;
+      background: #25d366;
+      color: #fff;
+      border-radius: 50%;
+      font-size: 32px;
+      z-index: 10;
+      box-shadow: 0 4px 10px #0003;
+    }
+
+    /* TABLETS */
+
+    @media(max-width: 900px) {
+
+      header {
+        flex-direction: column;
+        gap: 16px;
+        padding: 24px;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+    }
+
+    /* CELULARES */
+
+    @media(max-width: 600px) {
+
+      .marca {
+        font-size: 20px;
+      }
+
+      nav {
+        gap: 8px 12px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+
+      .secao,
+      .hero .secao {
+        padding: 48px 22px;
+      }
+
+      .grade,
+      .etapas {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .whatsapp-float {
+        width: 52px;
+        height: 52px;
+        right: 12px;
+        bottom: 12px;
+        font-size: 28px;
+      }
+
+    }
+
+  </style>
+
 </head>
 
 <body>
 
-<header>
-  <h1 class="logo-site">
-    <a href="index.html">NOAH ARQUITETURA</a>
-  </h1>
+  <!-- TOPO SOCIAL -->
 
-  <nav aria-label="Menu principal">
-    <a href="arquiteto-em-garopaba.html">Arquiteto em Garopaba</a>
-    <a href="index.html#projetos">Projetos</a>
-    <a href="galeria.html">Galeria</a>
-    <a href="dicas-noah.html" class="ativo" aria-current="page">
-      Dicas Noah
-    </a>
-  </nav>
-</header>
+  <div class="topo-social">
 
-<main>
+    <a href="https://www.instagram.com/noaharquitetura/"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Instagram">
 
-  <section class="titulo">
-    <h2>Serviços Noah Arquitetura</h2>
+      <i class="fab fa-instagram"></i>
 
-    <p class="subtitulo">
-      INTERIORES | ESCOLHA O SERVIÇO IDEAL PARA O SEU ESPAÇO
-    </p>
-
-    <p>
-      Na Noah Arquitetura, cada cliente pode escolher o nível de
-      atendimento que mais combina com sua necessidade — desde
-      uma orientação rápida para transformar um ambiente até
-      o desenvolvimento completo do projeto de interiores.
-    </p>
-  </section>
-
-  <section class="servicos" aria-label="Modalidades de atendimento">
-
-    <article class="servico">
-      <h3>Consultoria Online de Interiores</h3>
-
-      <p class="destaque">
-        Uma orientação profissional para quem precisa de ideias
-        e direcionamento.
-      </p>
-
-      <p>
-        Você nos envia fotos, medidas básicas e referências do
-        ambiente e conta o que gostaria de transformar.
-      </p>
-
-      <p>
-        A partir do nosso olhar profissional, analisamos o espaço
-        e apresentamos sugestões para melhorar sua composição,
-        estética e funcionalidade.
-      </p>
-
-      <p>
-        A consultoria pode incluir até duas imagens conceituais
-        desenvolvidas com auxílio de Inteligência Artificial,
-        permitindo visualizar possibilidades para o ambiente.
-      </p>
-
-      <p>
-        Ideal para quem já possui um espaço pronto e quer saber
-        o que mudar, melhorar ou acrescentar, sem contratar
-        um projeto completo.
-      </p>
-    </article>
-
-    <article class="servico">
-      <h3>Ambientação + Curadoria de Interiores</h3>
-
-      <p class="destaque">
-        Para quem deseja ir além da ideia e quer ajuda para
-        fazer as escolhas certas.
-      </p>
-
-      <p>
-        Além da proposta visual para o ambiente, realizamos
-        uma curadoria personalizada dos principais elementos
-        que irão compor o espaço.
-      </p>
-
-      <p>Podemos orientar a escolha de:</p>
-
-      <ul>
-        <li>Mobiliário e decoração;</li>
-        <li>Iluminação e luminárias;</li>
-        <li>Cores, revestimentos e materiais;</li>
-        <li>Cortinas, tapetes e tecidos;</li>
-        <li>
-          Painéis, ripados, marcenaria conceitual e outros
-          elementos decorativos;
-        </li>
-        <li>
-          Objetos e elementos que complementam a composição.
-        </li>
-      </ul>
-
-      <p>
-        Criamos uma proposta coerente com o estilo do cliente,
-        buscando equilíbrio entre materiais, cores, proporções
-        e mobiliário.
-      </p>
-
-      <p>
-        É uma ótima opção para quem deseja transformar e
-        ambientar um espaço sem a necessidade de desenvolver
-        todo o projeto técnico de interiores.
-      </p>
-    </article>
-
-    <article class="servico">
-      <h3>Projeto Completo de Interiores</h3>
-
-      <p class="destaque">
-        Do conceito aos detalhes necessários para a execução.
-      </p>
-
-      <p>
-        Para quem está construindo, reformando ou deseja uma
-        transformação mais completa, desenvolvemos o Projeto
-        de Interiores, considerando arquitetura, funcionalidade,
-        estética e as necessidades específicas de cada ambiente.
-      </p>
-
-      <p>
-        Nesta modalidade, o projeto pode ser desenvolvido de
-        forma integrada e compatibilizada com o projeto
-        arquitetônico e os projetos complementares, como
-        elétrico, hidrossanitário, iluminação, pontos de
-        equipamentos e demais necessidades técnicas.
-      </p>
-
-      <p>
-        São desenvolvidos os desenhos, especificações e
-        detalhamentos previstos no escopo contratado para
-        orientar a execução e reduzir interferências entre
-        arquitetura, interiores e instalações.
-      </p>
-
-      <p>
-        Quando a Noah Arquitetura também desenvolve o projeto
-        arquitetônico, podemos pensar arquitetura e interiores
-        desde o início de forma integrada, criando maior unidade
-        entre espaços, materiais, iluminação e soluções técnicas.
-      </p>
-    </article>
-
-  </section>
-
-  <section class="escolha">
-    <h3>Qual serviço é ideal para você?</h3>
-
-    <p>
-      <strong>
-        Precisa apenas de orientação e novas ideias?
-      </strong>
-      <br>
-      Escolha a Consultoria Online.
-    </p>
-
-    <p>
-      <strong>
-        Quer visualizar a transformação e receber ajuda na
-        escolha de materiais, mobiliário e decoração?
-      </strong>
-      <br>
-      Escolha Ambientação + Curadoria.
-    </p>
-
-    <p>
-      <strong>
-        Vai construir ou reformar e precisa de detalhamento
-        e integração técnica?
-      </strong>
-      <br>
-      Escolha o Projeto Completo de Interiores.
-    </p>
-
-    <p>
-      Fale com a Noah Arquitetura e conte um pouco sobre o seu
-      espaço. Vamos indicar a modalidade mais adequada para você.
-    </p>
-
-    <a
-      href="https://wa.me/5548996865891"
-      class="botao-contato"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Fale com a Noah pelo WhatsApp
-    </a>
-  </section>
-
-  <section class="galeria" aria-label="Ambientes e inspirações">
-    <img
-      src="images/cozinhasite.png"
-      alt="Inspiração de cozinha"
-      loading="lazy"
-    >
-
-    <img
-      src="images/saladeestar.png"
-      alt="Inspiração de sala de estar"
-      loading="lazy"
-    >
-
-    <img
-      src="images/saladejantar.png"
-      alt="Inspiração de sala de jantar"
-      loading="lazy"
-    >
-
-    <img
-      src="images/lavabo1.png"
-      alt="Inspiração de lavabo"
-      loading="lazy"
-    >
-
-    <img
-      src="images/salaestar_1.png"
-      alt="Inspiração de área gourmet"
-      loading="lazy"
-    >
-
-    <img
-      src="images/SERVICOS.png"
-      alt="Serviços Noah Arquitetura"
-      loading="lazy"
-    >
-  </section>
-
-</main>
-
-<footer>
-  <div class="redes">
-    <a
-      href="https://www.instagram.com/noaharquitetura/"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="Instagram da Noah Arquitetura"
-    >
-      <i class="fab fa-instagram" aria-hidden="true"></i>
     </a>
 
-    <a
-      href="https://wa.me/5548996865891"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="WhatsApp da Noah Arquitetura"
-    >
-      <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    <a href="https://wa.me/5548996865891"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="WhatsApp">
+
+      <i class="fab fa-whatsapp"></i>
+
     </a>
+
   </div>
 
-  <p>
-    © 2026 · Noah Arquitetura · Todos os direitos reservados
-  </p>
+  <!-- MENU PRINCIPAL -->
 
-  <p class="frase-fe">
-    "A Deus toda honra e toda glória."
-  </p>
-</footer>
+  <header>
 
-<a
-  href="https://wa.me/5548996865891"
-  class="whatsapp-float"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Entre em contato pelo WhatsApp"
->
-  <i class="fab fa-whatsapp" aria-hidden="true"></i>
-</a>
+    <a class="marca" href="/">
+      NOAH ARQUITETURA
+    </a>
+
+    <nav aria-label="Menu principal">
+
+      <a href="arquiteto-em-garopaba.html">
+        Arquiteto em Garopaba
+      </a>
+
+      <a href="projetos-de-interiores-garopaba.html">
+        Projetos de Interiores
+      </a>
+
+      <a href="index.html#projetos">
+        Projetos
+      </a>
+
+      <a href="galeria.html">
+        Galeria
+      </a>
+
+      <a href="dicas-noah.html" aria-current="page">
+        Consultoria de Projetos
+      </a>
+
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- APRESENTAÇÃO DA CONSULTORIA -->
+
+    <section class="hero">
+
+      <div class="secao">
+
+        <p class="subtitulo">
+          Atendimento presencial em Garopaba · SC
+        </p>
+
+        <h1>
+          Consultoria e análise de projetos arquitetônicos em Garopaba
+        </h1>
+
+        <p>
+          <strong>
+            Já possui um projeto arquitetônico e gostaria de uma
+            segunda opinião profissional antes de construir?
+          </strong>
+        </p>
+
+        <p>
+          A Noah Arquitetura oferece consultoria especializada
+          em análise de projetos arquitetônicos, auxiliando
+          clientes na identificação de possíveis melhorias,
+          soluções funcionais e melhor aproveitamento dos espaços.
+        </p>
+
+        <a class="btn"
+           href="https://wa.me/5548996865891?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consultoria%20de%20an%C3%A1lise%20de%20projeto%20em%20Garopaba."
+           target="_blank"
+           rel="noopener noreferrer">
+
+          Agende sua consultoria
+
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- O QUE ANALISAMOS -->
+
+    <section class="secao">
+
+      <div class="grade">
+
+        <div>
+
+          <h2>
+            Um olhar profissional antes de construir
+          </h2>
+
+          <p>
+            Antes de iniciar uma obra, é importante avaliar
+            se o projeto atende às suas necessidades
+            e apresenta soluções adequadas ao seu estilo de vida,
+            ao terreno e ao investimento disponível.
+          </p>
+
+          <p>
+            Nossa consultoria é indicada para quem já possui
+            uma planta baixa, um projeto arquitetônico
+            ou um projeto pronto e deseja uma análise
+            complementar antes de tomar decisões.
+          </p>
+
+          <p>
+            Consideramos também as particularidades da arquitetura
+            no litoral catarinense, buscando conforto
+            e funcionalidade.
+          </p>
+
+        </div>
+
+        <div>
+
+          <h2>O que analisamos?</h2>
+
+          <ul class="analise">
+
+            <li>
+              <i class="fas fa-check" aria-hidden="true"></i>
+              Funcionalidade da planta baixa
+            </li>
+
+            <li>
+              <i class="fas fa-check" aria-hidden="true"></i>
+              Dimensionamento e distribuição dos ambientes
+            </li>
+
+            <li>
+              <i class="fas fa-check" aria-hidden="true"></i>
+              Circulação e aproveitamento dos espaços
+            </li>
+
+            <li>
+              <i class="fas fa-check" aria-hidden="true"></i>
+              Orientação solar, ventilação e iluminação natural
+            </li>
+
+            <li>
+              <i class="fas fa-check" aria-hidden="true"></i>
+              Posicionamento das esquadrias e mobiliário
+            </li>
+
+            <li>
+              <i class="fas fa-check" aria-hidden="true"></i>
+              Integração dos ambientes internos e externos
+            </li>
+
+            <li>
+              <i class="fas fa-check" aria-hidden="true"></i>
+              Possibilidades de melhorias arquitetônicas
+            </li>
+
+            <li>
+              <i class="fas fa-check" aria-hidden="true"></i>
+              Soluções que possam contribuir para a economia
+              na construção
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- COMO FUNCIONA A CONSULTORIA -->
+
+    <div class="fundo">
+
+      <section class="secao">
+
+        <h2>Como funciona a consultoria?</h2>
+
+        <ol class="etapas">
+
+          <li>
+
+            <i class="far fa-calendar-check" aria-hidden="true"></i>
+
+            <h3>Agendamento</h3>
+
+            <p>
+              Entre em contato para agendar seu atendimento
+              presencial, com hora marcada, em Garopaba.
+            </p>
+
+          </li>
+
+          <li>
+
+            <i class="fas fa-ruler-combined" aria-hidden="true"></i>
+
+            <h3>Apresentação do projeto</h3>
+
+            <p>
+              Apresente suas plantas, desenhos arquitetônicos
+              e demais informações disponíveis.
+            </p>
+
+          </li>
+
+          <li>
+
+            <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+
+            <h3>Análise e orientações</h3>
+
+            <p>
+              Avaliamos as informações apresentadas
+              e identificamos oportunidades de melhoria, fornecemos um check list de cada item a ser readequado.
+            </p>
+
+          </li>
+
+          <li>
+
+            <i class="far fa-comments" aria-hidden="true"></i>
+
+            <h3>Esclarecimento de dúvidas</h3>
+
+            <p>
+              Conversamos sobre as soluções e alternativas
+              para auxiliar na sua tomada de decisão.
+            </p>
+
+          </li>
+
+        </ol>
+
+      </section>
+
+    </div>
+
+    <!-- EXPERIÊNCIA PROFISSIONAL -->
+
+    <section class="secao experiencia">
+
+      <p class="subtitulo">
+        Noah Arquitetura · Desde 2014
+      </p>
+
+      <h2>
+        Experiência, conhecimento e responsabilidade
+      </h2>
+
+      <p>
+       
+        Buscamos oferecer uma visão técnica e criteriosa,
+        equilibrando estética, funcionalidade e viabilidade.
+      </p>
+
+      <p class="nota">
+        A consultoria possui caráter orientativo
+        e não substitui o projeto executivo,
+        os projetos complementares, a aprovação municipal
+        ou a responsabilidade técnica dos profissionais
+        responsáveis pelo projeto e pela obra.
+      </p>
+
+    </section>
+
+    <!-- AGENDAMENTO -->
+
+    <section class="contato">
+
+      <h2>
+        Agende sua consultoria em Garopaba
+      </h2>
+
+      <p>
+        Atendimento exclusivamente presencial,
+        com hora marcada.
+        Entre em contato para solicitar informações
+        e orçamento.
+      </p>
+
+      <a class="btn"
+         href="https://wa.me/5548996865891"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        Agendar pelo WhatsApp
+
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+
+  <footer>
+
+    <div class="redes">
+
+      <a href="https://www.instagram.com/noaharquitetura/"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Instagram">
+
+        <i class="fab fa-instagram"></i>
+
+      </a>
+
+      <a href="https://wa.me/5548996865891"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="WhatsApp">
+
+        <i class="fab fa-whatsapp"></i>
+
+      </a>
+
+    </div>
+
+    <p>NOAH ARQUITETURA · Desde 2014</p>
+
+    <p>Garopaba, Santa Catarina</p>
+
+    <p>
+      <a href="mailto:noaharquitetura@hotmail.com">
+        noaharquitetura@hotmail.com
+      </a>
+    </p>
+
+    <p>
+      <a href="https://wa.me/5548996865891">
+        (48) 99686-5891
+      </a>
+    </p>
+
+    <p>
+      © Noah Arquitetura · Todos os direitos reservados
+    </p>
+
+    <p class="frase-fe">
+      A Deus toda honra e toda glória.
+    </p>
+
+  </footer>
+
+  <!-- WHATSAPP FLUTUANTE -->
+
+  <a class="whatsapp-float"
+     href="https://wa.me/5548996865891"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Fale conosco pelo WhatsApp">
+
+    <i class="fab fa-whatsapp"></i>
+
+  </a>
 
 </body>
 </html>
